@@ -2,6 +2,8 @@
 
 # OneRing
 
+**[Ver la presentación interactiva de OneRing ↗](https://onering-eight.vercel.app/)**
+
 **Diseño de producto · NFC · Servicios digitales · Modelización financiera**
 
 OneRing estudia si un anillo con comunicación de campo cercano (NFC) podría sustituir varias tarjetas de uso cotidiano. Este proyecto académico en equipo combina la definición del producto con un plan de operaciones y un escenario de ventas.
