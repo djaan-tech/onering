@@ -2,7 +2,7 @@
 
 # OneRing
 
-**[Ver la presentación interactiva de OneRing ↗](https://onering-eight.vercel.app/)**
+**[Ver la presentación interactiva de OneRing ↗](https://djaan-onering.vercel.app/)**
 
 **Diseño de producto · NFC · Estrategia de negocio · Planificación financiera**
 
