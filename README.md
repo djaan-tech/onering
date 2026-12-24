@@ -4,44 +4,59 @@
 
 **[Ver la presentación interactiva de OneRing ↗](https://onering-eight.vercel.app/)**
 
-**Diseño de producto · NFC · Servicios digitales · Modelización financiera**
+**Diseño de producto · NFC · Estrategia de negocio · Planificación financiera**
 
-OneRing estudia si un anillo con comunicación de campo cercano (NFC) podría sustituir varias tarjetas de uso cotidiano. Este proyecto académico en equipo combina la definición del producto con un plan de operaciones y un escenario de ventas.
+¿Usarías un anillo para pagar si ya llevas el móvil encima? En OneRing partimos de la idea de reunir las funciones de la cartera en un anillo. Durante el proyecto decidimos que la primera versión serviría para **pagar acercando la mano al lector**.
 
-## Problema
+## Proceso del proyecto
 
-Una persona que utiliza distintas tarjetas de acceso necesita llevarlas consigo, encontrar la adecuada y saber qué hacer si la pierde. Reunir varias funciones en un anillo simplificaría el gesto de uso, pero concentraría en un solo objeto las consecuencias de una pérdida.
+```mermaid
+flowchart TD
+    A["¿Qué llevaríamos de la cartera al anillo?"] --> B["Perfil de usuario y mapa de empatía"]
+    B --> C["Producto mínimo viable de pago por NFC"]
+    C --> D["Diseño de la prueba de uso"]
+    C --> E["Análisis de competencia y precios"]
+    D --> F["Propuesta de valor y modelo de negocio"]
+    E --> F
+    F --> G["Fabricación, distribución y soporte"]
+    G --> H["Previsión financiera y análisis de riesgos"]
+```
 
-## Solución propuesta
+### Del problema a la primera prueba
 
-El equipo planteó un anillo vinculado a una plataforma de configuración. El acceso a un recinto permite explicar el recorrido de una credencial.
+El mapa de empatía describía a una persona con poco tiempo, familiarizada con la tecnología y preocupada por la privacidad. Valoramos incluir identificación, localización y control de accesos. Para la primera versión elegimos un anillo sencillo con pago sin contacto mediante NFC. Así podíamos comprobar si el gesto de pagar con el anillo llegaba a convertirse en un hábito.
 
-| Momento | Acción del usuario | Condición para que funcione |
+> **¿Cómo mediríamos la utilidad del anillo?**
+>
+> Propusimos ofrecer una prueba gratuita de un mes y contar los pagos de cada participante. La hipótesis era que cada persona lo usaría **al menos 20 veces al mes**. La documentación recoge el diseño de la prueba y deja pendiente la medición.
+
+### Identidad visual
+
+El nombre **OneRing** nace de la expresión *all in one*. Queríamos que la marca transmitiera la idea de reunir varias funciones en una sola pieza. Elegimos una estética sencilla y futurista, adaptamos la tipografía y planteamos una vista 3D para que el cliente pudiera ver su diseño antes de pedir el anillo.
+
+### Decisiones de diseño y negocio
+
+| Pregunta | Trabajo del equipo | Decisión propuesta |
 | --- | --- | --- |
-| Alta | Vincula el anillo y elige un servicio. | El proveedor admite el alta de esa credencial. |
-| Uso | Acerca el anillo al lector de acceso. | El lector y el sistema del recinto reconocen la credencial. |
-| Pérdida | Solicita suspender el acceso. | El proveedor puede revocar la credencial y comunicar el cambio a los lectores. |
+| ¿Qué distinguiría a OneRing? | Comparamos el enfoque de Rikki en pagos con el de Oura y Ultrahuman en salud y bienestar. | Combinar el pago cotidiano con un diseño personalizable. |
+| ¿Qué funciones podían esperar? | Con la técnica SCAMPER exploramos otros materiales, estilos y usos del anillo. | Reservar para futuras versiones usos como abrir la puerta de casa o de la oficina. |
+| ¿Qué compraría el cliente? | Separamos la compra del anillo de los servicios recurrentes. | Ofrecer una versión básica y otra personalizada, con planes Plata y Oro para configuración, actualizaciones y soporte. |
+| ¿Cómo ajustar la producción a la demanda? | Estudiamos la fabricación externa, la personalización y el control de calidad. | Limitar las primeras tandas a 250 unidades cada seis meses y revisar el inventario según las ventas y las opiniones de los clientes. |
 
-El plan también contempló pagos y un aviso de separación respecto al móvil. Son hipótesis de producto pendientes de validación técnica. El estudio no acredita integración bancaria, detección de distancia ni pruebas con lectores reales.
+## Resultado y límites
 
-## Resultado
+El equipo preparó un **plan de negocio** con una estrategia de lanzamiento, un plan de operaciones y previsiones de inversión, ventas y tesorería. El análisis DAFO identificó la personalización como una ventaja y el precio de entrada como una dificultad frente a marcas ya establecidas.
 
-El resultado es un plan de negocio para dos variantes del anillo y un servicio de suscripción. El escenario inicial contempla **500 unidades** y un presupuesto de **109.870 €**, de los que 58.000 € corresponden a investigación y desarrollo.
+La siguiente decisión dependería de dos pruebas distintas. La primera sería comprobar que el anillo permite pagar de forma segura con lectores reales. La segunda, medir si los participantes siguen eligiéndolo después de las primeras compras. El proyecto académico dejó ambas cuestiones abiertas.
 
-| Variante | Unidades previstas | Precio unitario | Venta prevista |
-| --- | ---: | ---: | ---: |
-| Básica | 385 | 50 € | 19.250 € |
-| Personalizada | 80 | 70 € | 5.600 € |
-| **Total** | **465** | | **24.850 €** |
+<details>
+<summary>Anexo económico · Inversión y previsión de ventas</summary>
 
-Con estas hipótesis quedarían 35 unidades en inventario. Los 24.850 € representan ingresos brutos estimados por la venta de anillos. Para evaluar la rentabilidad habría que incorporar los ingresos recurrentes, los costes por variante y el calendario de gastos.
+El escenario de ventas directas del plan de negocio prevé vender **465 de 500 anillos**. Eso supone un 93 % de las unidades previstas y deja 35 en inventario.
 
-## Cómo revisar las cifras
+- [Inversión inicial](inversion.csv) desglosa siete partidas que suman **109.870 €**. La mayor es investigación y desarrollo, con 58.000 €.
+- [Ventas directas](ventas.csv) recoge las cantidades y los precios de las dos variantes. El modelo estima **24.850 €** de ingresos brutos por la venta de anillos, sin incluir suscripciones ni descontar costes.
 
-El [desglose de inversión](inversion.csv) y el [escenario de ventas](ventas.csv) se pueden abrir directamente en GitHub o en una hoja de cálculo. Los importes están expresados en euros, sin separadores de miles.
+Ambos archivos contienen estimaciones académicas. El escenario de ventas procede de la diapositiva «Ventas directas» de la presentación del plan de negocio.
 
-1. Suma la columna `importe_eur` de la inversión.
-2. Multiplica las unidades de cada variante por su precio de venta.
-3. Divide la suma de unidades previstas entre el lote inicial. El escenario supone vender el 93 % del lote.
-
-Los importes proceden del plan de negocio elaborado durante el proyecto. Son previsiones académicas. Este repositorio recoge el análisis de producto y sus supuestos, sin software de control ni firmware.
+</details>
